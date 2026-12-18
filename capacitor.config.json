@@ -1,0 +1,6 @@
+{
+  "appId": "com.mergifystudios.presspause",
+  "appName": "Press Pause Wellness",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
